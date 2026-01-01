@@ -1,0 +1,19 @@
+{
+  "common": {
+    "title": "Welkom",
+    "description": "Dit is een meertalige Next.js-app"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Over ons"
+  },
+  "footer": {
+    "description": "Uw fietskaart-metgezel",
+    "links": "Snelle links",
+    "privacy": "Privacybeleid",
+    "terms": "Servicevoorwaarden",
+    "contact": "Neem contact op",
+    "social": "Volg ons",
+    "rights": "Alle rechten voorbehouden."
+  }
+}

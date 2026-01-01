@@ -1,0 +1,19 @@
+{
+  "common": {
+    "title": "Willkommen",
+    "description": "Dies ist eine mehrsprachige Next.js-App"
+  },
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns"
+  },
+  "footer": {
+    "description": "Ihr Fahrrad-Kartierungsbegleiter",
+    "links": "Schnelllinks",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontaktieren Sie uns",
+    "social": "Folgen Sie uns",
+    "rights": "Alle Rechte vorbehalten."
+  }
+}

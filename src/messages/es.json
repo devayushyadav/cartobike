@@ -1,0 +1,19 @@
+{
+  "common": {
+    "title": "Bienvenido",
+    "description": "Esta es una aplicación Next.js multilingüe"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de"
+  },
+  "footer": {
+    "description": "Tu compañero de mapeo ciclista",
+    "links": "Enlaces rápidos",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "contact": "Contáctanos",
+    "social": "Síguenos",
+    "rights": "Todos los derechos reservados."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "common": {
+    "title": "Welcome",
+    "description": "This is a multilingual Next.js app"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  },
+  "footer": {
+    "description": "Your bike mapping companion",
+    "links": "Quick Links",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "social": "Follow Us",
+    "rights": "All rights reserved."
+  }
+}
